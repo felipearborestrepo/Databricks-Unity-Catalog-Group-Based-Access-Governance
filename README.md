@@ -170,7 +170,7 @@ ALTER TABLE lab_inventory.sales.orders
 
 **Analyst can still read the table, but emails are hidden:**
 
-![Analyst sees masked emails](screenshots/15-analyst-sees-masked.png)
+<img width="1565" height="825" alt="Screenshot 2026-12-14 at 15 22 43" src="https://github.com/user-attachments/assets/5a42f10a-3098-47e9-8919-c870e55f4133" />
 
 ### 6. Leaver test: remove the user from the group
 
